@@ -136,9 +136,90 @@ img {
 /* =============================================
    NAVIGATION
    ============================================= */
-.navbar {
+/* Top Bar */
+.top-bar {
+    background: var(--primary);
+    color: rgba(255,255,255,0.9);
+    font-size: 13px;
     position: fixed;
     top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1001;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.top-bar-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 6px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar-left {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.top-bar-item {
+    color: rgba(255,255,255,0.85);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.top-bar-item:hover {
+    color: #fff;
+}
+
+.top-bar-item svg {
+    flex-shrink: 0;
+}
+
+.top-bar-cta {
+    background: var(--accent);
+    color: #000;
+    padding: 5px 18px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: background 0.2s;
+}
+
+.top-bar-cta:hover {
+    background: var(--accent-hover);
+    color: #000;
+}
+
+@media (max-width: 768px) {
+    .top-bar-left {
+        gap: 12px;
+    }
+    .top-bar-item span,
+    .top-bar .top-bar-item:last-child {
+        display: none;
+    }
+    .top-bar-container {
+        padding: 5px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-bar-left a:nth-child(2) {
+        display: none;
+    }
+}
+
+.navbar {
+    position: fixed;
+    top: 36px;
     left: 0;
     right: 0;
     z-index: 1000;
@@ -464,7 +545,7 @@ img {
 /* Page Hero (smaller) */
 .page-hero {
     min-height: auto;
-    padding: 140px 0 80px;
+    padding: 176px 0 80px;
 }
 
 .page-hero .hero-content {
@@ -1373,6 +1454,9 @@ section {
 }
 
 @media (max-width: 768px) {
+    .navbar {
+        top: 32px;
+    }
     .nav-menu {
         display: none;
         position: absolute;

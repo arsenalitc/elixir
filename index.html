@@ -69,7 +69,7 @@
         .mobile-toggle span{width:24px;height:2px;background:var(--white)}
         .hero{min-height:100vh;background:linear-gradient(135deg,var(--primary-dark) 0%,var(--primary) 50%,var(--primary-light) 100%);display:flex;align-items:center;position:relative;overflow:hidden}
         .hero-pattern{position:absolute;top:0;left:0;right:0;bottom:0;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");opacity:.5}
-        .hero-container{max-width:1280px;margin:0 auto;padding:120px 24px 80px;position:relative;z-index:1}
+        .hero-container{max-width:1280px;margin:0 auto;padding:156px 24px 80px;position:relative;z-index:1}
         .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
         .hero-content h1{color:var(--white);margin-bottom:24px}
         .hero-content h1 span{color:var(--accent)}
@@ -86,7 +86,7 @@
         .hero-product-img{max-width:100%;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.3));animation:float 6s ease-in-out infinite}
         @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
         @media(max-width:1024px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-content p{margin-left:auto;margin-right:auto}.hero-badges,.hero-buttons{justify-content:center}.hero-visual{margin-top:40px}}
-        @media(max-width:768px){.nav-menu{display:none;position:absolute;top:80px;left:0;right:0;background:var(--primary-dark);flex-direction:column;padding:24px;gap:8px;box-shadow:var(--shadow-md)}.nav-menu.active{display:flex}.mobile-toggle{display:flex}}
+        @media(max-width:768px){.top-bar-left a:nth-child(2){display:none}.nav-menu{display:none;position:absolute;top:80px;left:0;right:0;background:var(--primary-dark);flex-direction:column;padding:24px;gap:8px;box-shadow:var(--shadow-md)}.nav-menu.active{display:flex}.mobile-toggle{display:flex}}
     </style>
 
     <!-- Defer non-critical CSS -->
@@ -217,6 +217,23 @@
     </script>
 </head>
 <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-left">
+                <a href="tel:+914424725070" class="top-bar-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +91-44-2472-5070
+                </a>
+                <a href="mailto:elixirin2008@gmail.com" class="top-bar-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    elixirin2008@gmail.com
+                </a>
+            </div>
+            <a href="contact.html" class="top-bar-cta">Get a Quote</a>
+        </div>
+    </div>
+
     <!-- Navigation with Dark Theme for White Logo -->
     <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
@@ -704,12 +721,13 @@
                         <li><a href="clients.html">Our Clients</a></li>
                         <li><a href="contact.html">Contact</a></li>
                         <li><a href="downloads.html">Downloads</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Elixir Electronics. All rights reserved. | GST: 33ABWPS7341B1ZG | IEC: 0407011471</p>
-                <p>Made with dedication in Chennai, India</p>
+                <p>&copy; 2026 Elixir Electronics. All rights reserved. | GST: 33ABWPS7341B1ZG | IEC: 0407011471</p>
+                <p>Made with dedication in Chennai, India | <a href="privacy-policy.html" style="color: rgba(255,255,255,0.7);">Privacy Policy</a></p>
             </div>
         </div>
     </footer>
@@ -769,5 +787,18 @@
             });
         }
     </script>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/69e20f2ea7ff261c327a98c4/1jmdgmji7';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
 </body>
 </html>
